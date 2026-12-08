@@ -7,7 +7,7 @@ export const profile = {
   email: '20244783@stu.cqu.edu.cn',
   github: 'https://github.com/CLGTWDLL',
   interests: ['机器人系统'],
-  introduction: '我在重庆大学国家卓越工程师学院学习，研究兴趣是机器人系统。项目经历包括五杆轮腿机构建模与 CAN / IMU 联调、K230 视觉与云台、电机联调，以及数学建模竞赛中的几何定位与搜索策略研究。',
+  introduction: '我在重庆大学国家卓越工程师学院学习，研究兴趣是机器人系统。项目经历包括五杆轮腿机构建模与 CAN / IMU 联调、K230 视觉与云台、电机联调，以及扫描隧道显微镜的控制板与前置放大板设计。',
   major: null as string | null,
   educationPeriod: '2024.9 至今' as string | null,
   awards: [

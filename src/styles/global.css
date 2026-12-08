@@ -59,8 +59,8 @@ li { margin: 7px 0; }
 .project-image img { width: 100%; height: 100%; object-fit: cover; }
 .project-rhinopi-x1 .project-image img { object-position: center; }
 .project-k230-vision .project-image img { object-position: 50% 66%; }
-.project-mathematical-modeling .project-image { background: #fff; border: 1px solid #f0f4fa; }
-.project-mathematical-modeling .project-image img { object-fit: contain; }
+.project-stm .project-image { background: #000; }
+.project-stm .project-image img { object-fit: contain; }
 .project-preview figcaption { margin-top: 8px; color: var(--muted); font-size: 11px; line-height: 1.7; }
 .project-copy { display: flex; flex-direction: column; min-width: 0; padding: 3px 0 4px; align-self: stretch; }
 .project-copy h3 { color: var(--blue); font-size: 25px; line-height: 1.45; margin: 0 0 11px; letter-spacing: -.4px; }
