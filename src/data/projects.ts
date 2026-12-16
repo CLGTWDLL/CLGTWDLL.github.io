@@ -16,7 +16,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    tags: ['URDF / STL', '仿真建模'],
+    tags: ['五杆轮腿', 'MuJoCo 仿真', 'LQR + VMC', 'CAN / IMU'],
     slug: 'rhinopi-x1', name: '轮腿机器人', englishName: '基于RhinoPi X1', featured: true,
     summary: '基于五杆轮腿机构，开展机器人建模、LQR + VMC 控制仿真与实机联调。',
     contributionSummary: '五连杆机构设计与仿真调参，并进行实机联调',
@@ -28,7 +28,7 @@ export const projects: Project[] = [
     evidence: [],
   },
   {
-    tags: ['目标检测', '云台控制', 'STM32', 'K230'],
+    tags: ['K230 端侧视觉', '钢球检测', 'STM32 云台', '串口联调'],
     slug: 'k230-vision', name: 'K230视觉与电机联调', englishName: '目标检测与电机控制', featured: false,
     summary: '面向钢球检测与位置反馈，结合 K230 端侧视觉、STM32 云台控制与电机驱动联调。',
     contributionSummary: '参与数据采集、检测部署，以及视觉与云台、电机的接口联调。',
@@ -40,7 +40,7 @@ export const projects: Project[] = [
     evidence: [{ label: '标定结果摘要', url: '/evidence/k230-calibration.json' }],
   },
   {
-    tags: ['模拟电路', 'PCB 设计', 'SolidWorks'],
+    tags: ['低噪声前放', '16-bit ADC/DAC', 'PCB 设计', '屏蔽盒设计'],
     slug: 'stm', name: '扫描隧道显微镜（STM）', englishName: '控制板与前置放大板', featured: false,
     summary: '前置放大板用 OPA627 将隧穿电流转为电压，控制板用 ADS8685 采集该信号，并通过四颗 AD5761R 输出扫描与偏置电压。已完成两块板的实物制作与调试。',
     contributionSummary: '重新设计控制板和前置放大板，并绘制配套屏蔽盒。',
