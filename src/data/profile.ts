@@ -6,8 +6,9 @@ export const profile = {
   college: '国家卓越工程师学院',
   email: '20244783@stu.cqu.edu.cn',
   github: 'https://github.com/CLGTWDLL',
-  interests: ['机器人系统'],
-  introduction: '我在重庆大学国家卓越工程师学院学习，研究兴趣是机器人系统。项目经历包括五杆轮腿机构建模与 CAN / IMU 联调、K230 视觉与云台、电机联调，以及扫描隧道显微镜的控制板与前置放大板设计。',
+  interests: ['具身智能', '机器人操作与运动控制'],
+  researchInterests: ['具身智能', '机器人操作与运动控制', '运动规划', '柔顺力控', '受限操作'],
+  introduction: '我在重庆大学国家卓越工程师学院学习，研究兴趣为具身智能、机器人操作与运动控制。项目经历包括七自由度/双臂机械臂的受限操作与柔顺控制研究，以及五杆轮腿机器人建模与控制、K230 视觉与云台电机联调、扫描隧道显微镜控制板与前置放大板设计。',
   major: null as string | null,
   educationPeriod: '2024.9 至今' as string | null,
   awards: [

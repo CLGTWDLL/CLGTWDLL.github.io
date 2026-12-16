@@ -41,9 +41,7 @@ const displayedAwards = [...profile.awards].sort((a, b) => Number(b.name === '�
       <section id="interests" class="info-panel interests-panel">
         <h2><Icon name="bulb" size={27} />Research Interests</h2>
         <ul class="interest-tags">
-          {profile.interests.map(interest => <li>{interest}</li>)}
-          <li>轮腿机构建模与控制</li>
-          <li>感知部署及系统联调</li>
+          {profile.researchInterests.map(interest => <li>{interest}</li>)}
         </ul>
       </section>
     </div>
