@@ -7,7 +7,7 @@
 1. 校园背景：`public/images/cqu-library.jpg`，真实图书馆照片，以 CSS 降低对比度和饱和度、渐隐处理。
 2. RhinoPi X1：`public/images/projects/rhinopi-reference.png`，项目 URDF / STL 的 MuJoCo 模型渲染。
 3. K230：`public/images/projects/k230-detection.jpg`，钢球目标检测输出；标定摘要为 `public/evidence/k230-calibration.json`。
-4. STM 项目使用 `public/images/projects/stm-board.jpg`，用户提供的 STM 实机照片（2026-12-16）。ADC/DAC、运放输出及前放放大与纹波结果由本人确认。
+4. STM 项目使用 `public/images/projects/stm-board.jpg`，用户提供的 STM 实机照片（2026-12-16）。ADC/DAC 闭环测试与微弱信号低噪声放大验证结果由本人确认。
 5. 简历：`public/files/lihaohan-cv.pdf`；教育信息和六项奖项已由本人确认。
 
 ## 更新位置

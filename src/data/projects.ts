@@ -44,7 +44,7 @@ export const projects: Project[] = [
     slug: 'stm', name: '扫描隧道显微镜（STM）', englishName: '控制板与前置放大板', featured: false,
     summary: '前置放大板用 OPA627 将隧穿电流转为电压，控制板用 ADS8685 采集该信号，并通过四颗 AD5761R 输出扫描与偏置电压。已完成两块板的实物制作与调试。',
     contributionSummary: '重新设计控制板和前置放大板，并绘制配套屏蔽盒。',
-    resultSummary: '控制板正常实现 ADC 采集与 DAC 输出，运放输出误差很小；前置放大板可正常放大，输出纹波很小。原理图、PCB 布局及屏蔽盒三维模型均已公开。',
+    resultSummary: '控制板正常实现 ADC 采集与 DAC 输出；完成 16-bit ADC/DAC 闭环测试与微弱信号低噪声放大验证。原理图、PCB 布局及屏蔽盒三维模型均已公开。',
     github: 'https://github.com/CLGTWDLL/STM',
     image: '/images/projects/stm-board.jpg',
     imageAlt: 'STM 实机硬件，绿色电路板上焊有运放、ADC/DAC 芯片并连接排线和接线端子',
