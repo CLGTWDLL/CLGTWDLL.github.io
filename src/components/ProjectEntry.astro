@@ -17,11 +17,6 @@ const { project, showEvidence = false } = Astro.props;
     <p class="project-fact"><strong>我的贡献：</strong><span>{project.contributionSummary}</span></p>
     <p class="project-fact"><strong>关键结果：</strong><span>{project.resultSummary}</span></p>
     <div class="project-links">
-      {project.tags && project.tags.length > 0 && (
-        <ul class="project-tags" aria-label="核心技术与实测结果">
-          {project.tags.map(tag => <li>{tag}</li>)}
-        </ul>
-      )}
       <a class="project-detail-link" href={project.github} target="_blank" rel="noopener noreferrer">GitHub 仓库 <Icon name="external" size={14} /></a>
     </div>
     {showEvidence && <div class="evidence-links">{project.evidence.filter(item => item.url.startsWith('/')).map(item => <a href={item.url}>{item.label} ↗</a>)}</div>}
